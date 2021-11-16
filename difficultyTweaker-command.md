@@ -1,2 +1,2 @@
 The `/difficultyTweaker` command is the command that allows you to configure many aspects of the mod's mixins.
-This command has custom feedback at all steps of it's syntax, meaning that `/difficultyTweaker bee` won't just give you an error, it'll tell you information about the bee mixin or that `/difficultyTweaker bee active` will give you information like the current state of the setting and the deafult state of the setting.
+This command has custom feedback at all steps of it's syntax, meaning that `/difficultyTweaker entity bee` won't just give you an error, it'll tell you information about the bee mixin or that `/difficultyTweaker entity bee active` will give you information like the current state of the setting and the deafult state of the setting.
